@@ -1,0 +1,45 @@
+{
+  "name": "grass-online-faker",
+  "version": "2.0.0",
+  "description": "Un client Node.js avanzato per la rete proxy Grass (https://app.grass.io) con logging Pino, riconnessione automatica e gestione robusta degli errori",
+  "main": "index.js",
+  "keywords": [
+    "grass",
+    "proxy",
+    "websocket",
+    "network",
+    "client",
+    "socks5",
+    "pino",
+    "logging"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js 2efc3IZMPN6Zg2K6YJ778ihM263 socks5://PHDI2rjus5dshQg:xe6LOPvDMSZi40V@206.170.57.70:55416",
+    "start-no-proxy": "node index.js 2efc3IZMPN6Zg2K6YJ778ihM263",
+    "start-debug": "LOG_LEVEL=debug node index.js 2efc3IZMPN6Zg2K6YJ778ihM263 socks5://PHDI2rjus5dshQg:xe6LOPvDMSZi40V@206.170.57.70:55416",
+    "start-silent": "LOG_LEVEL=error node index.js 2efc3IZMPN6Zg2K6YJ778ihM263 socks5://PHDI2rjus5dshQg:xe6LOPvDMSZi40V@206.170.57.70:55416"
+  },
+  "author": "Alessio Carrafa <alessio@example.com>",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alessiocarrafa/grass-online-faker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alessiocarrafa/grass-online-faker/issues"
+  },
+  "homepage": "https://github.com/alessiocarrafa/grass-online-faker#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "1.11.0",
+    "https-proxy-agent": "7.0.6",
+    "pino": "^8.16.0",
+    "pino-pretty": "^10.2.0",
+    "socks-proxy-agent": "8.0.5",
+    "uuid": "11.1.0",
+    "ws": "8.18.3"
+  }
+}
